@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlavoRa.</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HIDDEN CHECKBOX FOR CSS-ONLY SIDEBAR TOGGLE   -->
+    <input type="checkbox" id="sidebar-toggle" class="sidebar-checkbox">
+    
+    <!-- HEADER SECTION                                -->
+    <header id="main-header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="#home">flavoRa.</a></h1>
+            </div>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#recipes">Recipes</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li>
+                        <label for="sidebar-toggle" class="search-icon" title="Open search sidebar" aria-label="Open search and filter sidebar">
+                            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                        </label>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- MAIN CONTENT WRAPPER                          -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="heading-wrapper">
+                        <h2>
+                            <span class="font-light">Every Flavour tells</span><br>
+                            <span class="font-bold">its own Story</span>
+                        </h2>
+                    </div>
+                    <p>Discover easy, delicious recipes that bring families together around the dinner table.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED RECIPES SECTION -->
+        <section id="featured-recipes">
+            <div class="container">
+                <h2>Featured Recipes</h2>
+                <div class="featured-grid">
+                    <article class="featured-card" id="featured-card-1">
+                        <div class="card-text-content">
+                            <p class="card-tagline">Recipe of the Week</p>
+                            <h3>Classic Chocolate Chip Cookies</h3>
+                        </div>
+                        <a href="#recipes" class="card-button">Get Recipe</a>
+                    </article>
+                    <article class="featured-card" id="featured-card-2">
+                        <div class="card-text-content">
+                            <p class="card-tagline">Trending Now</p>
+                            <h3>15-Minute Pasta Primavera</h3>
+                        </div>
+                        <a href="recipe-pasta.html" class="card-button">Get Recipe</a>
+                    </article>
+                    <article class="featured-card" id="featured-card-3">
+                        <div class="card-text-content">
+                            <p class="card-tagline">Editor's Choice</p>
+                            <h3>Grandma's Secret Apple Pie</h3>
+                        </div>
+                        <a href="#recipes" class="card-button">Get Recipe</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- RECIPE CATEGORIES SECTION -->
+        <section id="recipe-categories">
+            <div class="container">
+                <p class="section-eyebrow">OUR FLAVORS</p>
+                <h2>Choose your flavor,<br>crush the craving</h2>
+                <div class="categories-grid">
+                    <div class="category-card" id="category-card-1">
+                        <h3>Breakfast & Brunch</h3>
+                        <p>Start your day deliciously</p>
+                    </div>
+                    <div class="category-card" id="category-card-2">
+                        <h3>Quick & Easy</h3>
+                        <p>30 minutes or less</p>
+                    </div>
+                    <div class="category-card" id="category-card-3">
+                        <h3>Comfort Food</h3>
+                        <p>Soul-warming classics</p>
+                    </div>
+                    <div class="category-card" id="category-card-4">
+                        <h3>Healthy Options</h3>
+                        <p>Nutritious and delicious</p>
+                    </div>
+                    <div class="category-card" id="category-card-5">
+                        <h3>Desserts & Sweets</h3>
+                        <p>Sweet tooth satisfaction</p>
+                    </div>
+                    <div class="category-card" id="category-card-6">
+                        <h3>International Cuisine</h3>
+                        <p>Flavors from around the world</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAIN RECIPES SECTION -->
+        <section id="recipes">
+            <div class="container">
+                <p class="section-eyebrow">Our Favorite Recipes</p>
+                <h2>A single recipe,<br>infinite flavour paths</h2>
+                <div class="recipe-showcase-grid">
+                    <article class="showcase-card card-style-1">
+                        <h3>Chocolate Chip Cookies</h3>
+                        <p>Soft, chewy, and loaded with chocolate chips.</p>
+                        <button class="learn-more-btn" data-recipe="cookies">LEARN MORE &rarr;</button>
+                    </article>
+                    <article class="showcase-card card-style-2">
+                        <h3>Creamy Chicken Alfredo</h3>
+                        <p>A rich, creamy, and satisfying pasta classic.</p>
+                        <button class="learn-more-btn" data-recipe="pasta">LEARN MORE &rarr;</button>
+                    </article>
+                    <article class="showcase-card card-style-3">
+                        <h3>Fresh Garden Salad</h3>
+                        <p>Crisp, fresh vegetables with a zesty vinaigrette.</p>
+                        <button class="learn-more-btn" data-recipe="salad">LEARN MORE &rarr;</button>
+                    </article>
+                    <article class="showcase-card card-style-4">
+                        <h3>Margherita Pizza</h3>
+                        <p>Simple, classic, and absolutely delicious.</p>
+                        <a href="recipe.html" class="learn-more-btn">LEARN MORE &rarr;</a>
+                    </article>
+                    <article class="showcase-card card-style-5">
+                        <h3>Chocolate Brownies</h3>
+                        <p>Fudgy, rich, and intensely chocolatey.</p>
+                        <button class="learn-more-btn" data-recipe="brownies">LEARN MORE &rarr;</button>
+                    </article>
+                    <article class="showcase-card card-style-6">
+                        <h3>Coming Soon!</h3>
+                        <p>Our next delicious creation is on its way.</p>
+                        <button class="learn-more-btn" disabled>LEARN MORE &rarr;</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- HIDDEN RECIPE DATA (for modal) -->
+        <div class="recipe-data-storage" style="display: none;">
+            <article id="recipe-cookies">
+                <h3 class="data-title">Chocolate Chip Cookies</h3>
+                <p class="data-description">The ultimate classic: soft, chewy, and loaded with molten chocolate chips. Perfect for any occasion.</p>
+                <img class="data-image" src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=800" alt="A batch of freshly baked chocolate chip cookies on a cooling rack.">
+                <div class="data-ingredients">
+                    <h4>Ingredients</h4>
+                    <ul>
+                        <li>1 cup salted butter, softened</li>
+                        <li>1 cup white sugar</li>
+                        <li>1 cup light brown sugar, packed</li>
+                        <li>2 tsp pure vanilla extract</li>
+                        <li>2 large eggs</li>
+                        <li>3 cups all-purpose flour</li>
+                        <li>1 tsp baking soda</li>
+                        <li>2 cups chocolate chips</li>
+                    </ul>
+                </div>
+                <div class="data-procedure">
+                    <h4>Procedure</h4>
+                    <ol>
+                        <li>Preheat oven to 375°F (190°C).</li>
+                        <li>Cream together butter and sugars until smooth.</li>
+                        <li>Beat in eggs one at a time, then stir in vanilla.</li>
+                        <li>In a separate bowl, combine flour and baking soda; gradually add to the creamed mixture.</li>
+                        <li>Stir in chocolate chips.</li>
+                        <li>Drop by large spoonfuls onto ungreased pans and bake for about 10 minutes.</li>
+                    </ol>
+                </div>
+            </article>
+            <article id="recipe-pasta">
+                <h3 class="data-title">Creamy Chicken Alfredo</h3>
+                <p class="data-description">A rich, creamy, and satisfying pasta classic that comes together in under 30 minutes.</p>
+                <img class="data-image" src="https://images.unsplash.com/photo-1621996346565-e326e2021e3e?w=800" alt="A white bowl filled with creamy chicken alfredo pasta, garnished with parsley.">
+                <div class="data-ingredients">
+                    <h4>Ingredients</h4>
+                    <ul>
+                        <li>8 oz fettuccine pasta</li>
+                        <li>1 lb boneless, skinless chicken breast</li>
+                        <li>2 tbsp butter</li>
+                        <li>1 cup heavy cream</li>
+                        <li>1 cup grated Parmesan cheese</li>
+                    </ul>
+                </div>
+                <div class="data-procedure">
+                    <h4>Procedure</h4>
+                    <ol>
+                        <li>Cook pasta according to package directions.</li>
+                        <li>While pasta cooks, season and cook chicken until no longer pink. Set aside.</li>
+                        <li>In a saucepan, melt butter. Stir in heavy cream and bring to a simmer.</li>
+                        <li>Whisk in Parmesan cheese until the sauce is smooth.</li>
+                        <li>Combine the cooked pasta, chicken, and sauce.</li>
+                    </ol>
+                </div>
+            </article>
+            <article id="recipe-salad">
+                <h3 class="data-title">Fresh Garden Salad</h3>
+                <p class="data-description">Crisp, fresh vegetables with a zesty vinaigrette. A perfect side or light meal.</p>
+                <img class="data-image" src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800" alt="A vibrant garden salad with mixed greens, tomatoes, avocado, and seeds in a white bowl.">
+                <div class="data-ingredients"><h4>Ingredients</h4>...</div>
+                <div class="data-procedure"><h4>Procedure</h4>...</div>
+            </article>
+            <article id="recipe-pizza">
+                <h3 class="data-title">Margherita Pizza</h3>
+                <p class="data-description">Simple, classic, and absolutely delicious. The taste of Italy in your own kitchen.</p>
+                <img class="data-image" src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=800" alt="A classic Margherita pizza with fresh basil, mozzarella, and tomato sauce on a wooden board.">
+                <div class="data-ingredients"><h4>Ingredients</h4>...</div>
+                <div class="data-procedure"><h4>Procedure</h4>...</div>
+            </article>
+            <article id="recipe-brownies">
+                <h3 class="data-title">Chocolate Brownies</h3>
+                <p class="data-description">Fudgy, rich, and intensely chocolatey. The only brownie recipe you'll ever need.</p>
+                <img class="data-image" src="https://images.unsplash.com/photo-1593417332214-7a4225345787?w=800" alt="A stack of fudgy chocolate brownies dusted with powdered sugar.">
+                <div class="data-ingredients"><h4>Ingredients</h4>...</div>
+                <div class="data-procedure"><h4>Procedure</h4>...</div>
+            </article>
+        </div>
+    </main>
+    
+    <!-- RECIPE POP-UP MODAL                           -->
+    <div class="recipe-modal-overlay">
+        <div class="recipe-modal-content">
+            <button class="modal-close-btn" aria-label="Close recipe details">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img src="" alt="Recipe Image" class="modal-recipe-image">
+                </div>
+                <div class="modal-text-container">
+                    <h3 class="modal-recipe-title"></h3>
+                    <p class="modal-recipe-description"></p>
+                    <div class="modal-ingredients-list"></div>
+                </div>
+            </div>
+            <div class="modal-navigation">
+                <button class="modal-nav-btn prev" aria-label="Previous recipe">&leftarrow;</button>
+                <button class="modal-nav-btn next" aria-label="Next recipe">&rightarrow;</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SIDEBAR / OFF-CANVAS MENU                     -->
+    <aside id="sidebar">
+        <label for="sidebar-toggle" class="sidebar-close" title="Close sidebar" aria-label="Close sidebar">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </label>
+        <div class="sidebar-content">
+            <div class="search-widget">
+                <h3>Find Your Perfect Recipe</h3>
+                <form class="search-form">
+                    <input type="search" placeholder="Search recipes..." class="search-input">
+                    <button type="submit" class="search-btn">Search</button>
+                </form>
+            </div>
+            <div class="popular-posts">
+                <h3>Popular Posts</h3>
+                <ul>
+                    <li><a href="#recipes">Classic Chocolate Chip Cookies</a></li>
+                    <li><a href="#recipes">Creamy Chicken Alfredo</a></li>
+                    <li><a href="#recipes">Homemade Margherita Pizza</a></li>
+                </ul>
+            </div>
+            <div class="categories-widget">
+                <h3>Recipe Categories</h3>
+                <ul>
+                    <li><a href="#recipe-categories">Breakfast & Brunch</a></li>
+                    <li><a href="#recipe-categories">Quick & Easy</a></li>
+                    <li><a href="#recipe-categories">Comfort Food</a></li>
+                </ul>
+            </div>
+            <div class="kitchen-tips">
+                <h3>Tip of the Day</h3>
+                <div class="tip-content">
+                    <p><strong>Fresh Herb Storage:</strong> Store fresh herbs like a bouquet - trim stems and place in water, then cover with a plastic bag and refrigerate.</p>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- ABOUT SECTION                                 -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About Rameesha & flavoRa</h2>
+            <div class="about-slider-container">
+                <!-- Hidden Radio Buttons for CSS-only slider control -->
+                <input type="radio" name="about-slider" id="about-slide-1" class="slider-radio" checked>
+                <input type="radio" name="about-slider" id="about-slide-2" class="slider-radio">
+                <input type="radio" name="about-slider" id="about-slide-3" class="slider-radio">
+                <input type="radio" name="about-slider" id="about-slide-4" class="slider-radio">
+                
+                <!-- The wrapper that moves horizontally -->
+                <div class="about-slider-wrapper">
+                    <div class="about-card card-color-1" id="intro-card">
+                        <div class="intro-image-container">
+                            <img src="sarah.png" alt="Portrait of Rameesha, the creator of flavoRa, smiling in her kitchen." class="about-image">
+                        </div>
+                        <div class="intro-text-container">
+                            <p>Hi! I'm Rameesha, a passionate home cook who believes that great food brings people together. My culinary journey started in my grandmother's kitchen, where I learned that cooking is about creating memories and sharing love.</p>
+                        </div>
+                    </div>
+                    <div class="about-card card-color-2">
+                        <h3>My Cooking Philosophy</h3>
+                        <p>I believe that good food doesn't have to be complicated. Some of my favorite meals are the simplest ones – fresh ingredients prepared with care and served with love. I want to inspire you to get into the kitchen and create something delicious.</p>
+                    </div>
+                    <div class="about-card card-color-3">
+                        <h3>What You'll Find Here</h3>
+                        <p>At Flavora, you'll discover a mix of family favorites, international classics, and creative new recipes. I focus on:</p>
+                        <ul>
+                            <li>Easy-to-follow recipes</li>
+                            <li>Tips and techniques</li>
+                            <li>Stories behind the recipes</li>
+                        </ul>
+                    </div>
+                    <div class="about-card card-color-4">
+                        <h3>My Mission</h3>
+                        <p>My mission is simple: to make home cooking accessible, enjoyable, and rewarding for everyone. I want to help you create meals that bring your family and friends together around the table.</p>
+                    </div>
+                </div>
+                
+                <!-- Navigation using labels for the radio buttons -->
+                <div class="slider-nav">
+                    <div class="nav-group nav-for-slide-1">
+                        <label for="about-slide-2" class="slider-btn next-btn" aria-label="Next slide">&rightarrow;</label>
+                    </div>
+                    <div class="nav-group nav-for-slide-2">
+                        <label for="about-slide-1" class="slider-btn prev-btn" aria-label="Previous slide">&leftarrow;</label>
+                        <label for="about-slide-3" class="slider-btn next-btn" aria-label="Next slide">&rightarrow;</label>
+                    </div>
+                    <div class="nav-group nav-for-slide-3">
+                        <label for="about-slide-2" class="slider-btn prev-btn" aria-label="Previous slide">&leftarrow;</label>
+                        <label for="about-slide-4" class="slider-btn next-btn" aria-label="Next slide">&rightarrow;</label>
+                    </div>
+                    <div class="nav-group nav-for-slide-4">
+                        <label for="about-slide-3" class="slider-btn prev-btn" aria-label="Previous slide">&leftarrow;</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER / CONTACT SECTION                      -->
+    <footer id="contact">
+        <div class="newsletter-signup"> 
+            <h3>Get Weekly Recipe Updates</h3>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email address" class="email-input" required>
+                <button type="submit" class="subscribe-btn">Subscribe</button>
+            </form>
+        </div>
+
+        <div class="footer-content container">
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                    <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <div class="footer-contact">
+                    <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> hello@flavora.com</p>
+                    <p><i class="fa-solid fa-phone" aria-hidden="true"></i> (555) 123-COOK</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 Flavora. All rights reserved.</p>
+                <p>Created by Rameesha Zafar | Web Development Project</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

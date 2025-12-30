@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- The title is specific to this recipe for better SEO -->
+    <title>Classic Margherita Pizza Recipe | FlavoRa.</title>
+    
+    <!-- We link to the same external resources to keep the look consistent -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- IMPORTANT: This links to a NEW stylesheet we will create just for recipe pages -->
+    <link rel="stylesheet" href="recipe.css">
+</head>
+<body>
+
+    <!-- HEADER & NAVIGATION (COPIED FROM MAIN PAGE)   -->
+    <!-- We reuse the exact same header to give the user a consistent experience.
+         The links will work perfectly to navigate back to other sections of the main page. -->
+    <header id="main-header">
+        <div class="container">
+            <div class="logo">
+                <!-- Links back to the main page's home section -->
+                <h1><a href="index.html#home">flavoRa.</a></h1>
+            </div>
+            <nav id="main-nav">
+                <ul>
+                    <!-- All links now point back to the main 'testing.html' file with the correct anchor -->
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#recipes">Recipes</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                    <!-- The search icon can stay, but it won't trigger a sidebar on this page unless you also copy that HTML/CSS. 
+                         For now, we keep it for visual consistency. -->
+                    <li><label for="sidebar-toggle" class="search-icon">🔍</label></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN RECIPE CONTENT                           -->
+    <main class="recipe-page-container">
+        
+        <article class="recipe-content">
+            <!-- This container will hold the main two-column layout -->
+            <div class="recipe-layout container">
+                
+                <!-- COLUMN 1: RECIPE IMAGE -->
+                <div class="recipe-image-column">
+                    <img src="s3.4.png" alt="A beautiful homemade Margherita Pizza">
+                    <!-- A button to easily go back -->
+                    <a href="index.html#recipes" class="back-to-recipes-btn">← Back to All Recipes</a>
+                </div>
+
+                <!-- COLUMN 2: RECIPE DETAILS -->
+                <div class="recipe-text-column">
+                    <h1 class="recipe-title">Classic Margherita Pizza</h1>
+                    <p class="recipe-description">
+                        Experience the true taste of Italy with this simple yet incredibly flavorful Margherita pizza. 
+                        Featuring a crisp crust, vibrant San Marzano tomato sauce, fresh mozzarella, and fragrant basil, 
+                        it's a timeless classic for a reason.
+                    </p>
+
+                    <div class="recipe-details">
+                        <h2>Ingredients</h2>
+                        <ul>
+                            <li>1 ball of fresh pizza dough (store-bought or homemade)</li>
+                            <li>1/2 cup San Marzano tomato sauce</li>
+                            <li>4 oz fresh mozzarella cheese, sliced or torn</li>
+                            <li>Handful of fresh basil leaves</li>
+                            <li>2 tbsp extra virgin olive oil</li>
+                            <li>Pinch of sea salt and black pepper</li>
+                            <li>Optional: 1 clove garlic, thinly sliced</li>
+                        </ul>
+
+                        <h2>Instructions</h2>
+                        <ol>
+                            <li><strong>Preheat Oven:</strong> Place a pizza stone or baking sheet in your oven and preheat to its highest temperature, typically 500-550°F (260-290°C).</li>
+                            <li><strong>Prepare Dough:</strong> On a lightly floured surface, stretch your pizza dough into a 10-12 inch round. Do not overwork the dough.</li>
+                            <li><strong>Add Sauce:</strong> Transfer the dough to a piece of parchment paper. Spread the tomato sauce evenly over the surface, leaving a small border for the crust. Drizzle with 1 tbsp of olive oil.</li>
+                            <li><strong>Add Toppings:</strong> Distribute the fresh mozzarella pieces evenly over the sauce. If using, scatter the sliced garlic.</li>
+                            <li><strong>Bake:</strong> Carefully slide the pizza (on the parchment paper) onto the preheated pizza stone. Bake for 7-10 minutes, or until the crust is golden brown and the cheese is bubbly and melted.</li>
+                            <li><strong>Finish & Serve:</strong> Remove the pizza from the oven. Top with fresh basil leaves, the remaining 1 tbsp of olive oil, and a pinch of sea salt. Slice and serve immediately!</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- FOOTER (COPIED FROM MAIN PAGE)                -->
+    <!-- Reusing the footer ensures brand consistency and provides contact/social links on every page. -->
+    <footer id="contact">
+        <div class="newsletter-signup"> 
+            <h3>Get Weekly Recipe Updates</h3>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email" class="email-input">
+                <button type="submit" class="subscribe-btn">Subscribe</button>
+            </form>
+        </div>
+        <div class="footer-content container">
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                    <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <div class="footer-contact">
+                    <p>📧 hello@flavora.com</p>
+                    <p>📞 (555) 123-COOK</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 Flavora. All rights reserved.</p>
+                <p>Created by Rameesha Zafar | Web Development Project</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
